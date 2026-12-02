@@ -7,13 +7,19 @@
   position: relative;
   background: transparent;
   width: 100%;
-  min-height: 100vh;
+  min-height: unset;
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 5rem 0 6rem;
+  padding: 0;
   scroll-snap-align: start;
+}
+
+.projects-section--row-only {
+  min-height: unset;
+  padding: 0 0 4rem;
+  justify-content: flex-start;
 }
 
 .projects-section__label {
@@ -46,24 +52,11 @@
   display: flex;
   gap: 24px;
   width: max-content;
-  animation: infiniteScroll linear infinite;
-}
-
-.infinite-row:hover .infinite-row__track {
-  animation-play-state: paused;
+  will-change: transform;
 }
 
 .infinite-row__item {
   flex-shrink: 0;
-}
-
-@keyframes infiniteScroll {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
 }
 
 .infinite-row__fade {
@@ -87,6 +80,6 @@
 
 @media (prefers-reduced-motion: reduce) {
   .infinite-row__track {
-    animation: none;
+    overflow-x: auto;
   }
 }

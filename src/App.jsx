@@ -166,7 +166,10 @@ export default function App() {
         <Hero />
         <About />
         <Skills />
-        <ProjectsInfiniteRow projects={projects} speed={35} />
+<section style={{ minHeight: "100vh", display: "flex", flexDirection: "column", justifyContent: "center" }}>
+  <ProjectsInfiniteRow projects={projects} speed={2} showHeader />
+  {/* <ProjectsInfiniteRow projects={projects} speed={28} reverse /> */}
+</section>
         <Contact />
       </div>
     </div>

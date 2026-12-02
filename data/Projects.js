@@ -46,14 +46,21 @@ const projects = [
     link:"https://www.opticamanarte.com/", 
   },
 
-  /*
   {
     title: "Yes House",
-    description: "Real estate frontend build",
-    image: null, // TODO: screenshot em /Portfolio/yes-house.png
+    description: "Real estate website with multiple properties, a contact form and advanced admin board.",
+    image: "/Portfolio/yes-house.png",
     planet: "jupiter",
-    link: null, // TODO: link do site
-  }, */
+    link: "https://yeshouse.pt/",
+  }, 
+
+  {
+    title: "Santos Rodrigues",
+    description: "Two in one website for a real estate company and their property management business.",
+    image: "/Portfolio/santos-rodrigues.png",
+    planet: "earth",
+    link: "https://srsantosrodrigues.pt/",
+  }
 ];
 
 export default projects;
